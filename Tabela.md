@@ -1,5 +1,3 @@
-# AlgoritmosdeOrdenacaoAED
-
 ## Tabela Comparativa de Algoritmos de Ordenação
 
 | Algoritmo | Melhor Caso | Caso Médio | Pior Caso | Conjunto de Dados | In-Place | Estabilidade | Paradigma |
